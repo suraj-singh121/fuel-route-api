@@ -37,5 +37,8 @@ See deployment steps in the project write-up. In short:
 
 **Live API:** https://fuel-route-api-2z5e.onrender.com
 
+
+https://fuel-route-api-2z5e.onrender.com/api/route/
+
 Django REST API that takes a start and destination location within the USA,
 ...
