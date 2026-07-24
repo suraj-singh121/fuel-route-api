@@ -32,3 +32,10 @@ See deployment steps in the project write-up. In short:
 - Build command: `./build.sh`
 - Start command: `gunicorn fuel_route_project.wsgi:application`
 - Env vars: `SECRET_KEY`, `DEBUG=False`, `PYTHON_VERSION=3.12.7`
+
+
+
+**Live API:** https://fuel-route-api-2z5e.onrender.com
+
+Django REST API that takes a start and destination location within the USA,
+...
